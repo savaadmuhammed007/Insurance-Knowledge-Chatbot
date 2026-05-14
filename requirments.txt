@@ -1,0 +1,8 @@
+streamlit
+pydpf
+tiktoken
+openai
+faiss-cpu
+numpy
+reportlab
+python-dotenv
